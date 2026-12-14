@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Nouha MADIEN', title: 'Full-Stack Developer', location: 'Dar Fadhal, La Soukra, Ariana', email: 'madiennouha96@gmail.com',
-  github: 'https://github.com/MadienNouha1', linkedin: 'https://linkedin.com/in/nouhamadien', cv: '', image: '/images/graduation-portrait.png',
+  github: 'https://github.com/MadienNouha1', linkedin: 'https://linkedin.com/in/nouhamadien', cv: '/CV_Nouha_Madien.pdf', image: '/images/graduation-portrait.png',
   headline: 'Full-Stack Developer building intelligent web applications.',
   intro: 'I am a recent computer science graduate with a professional master’s degree in Intelligent Web Applications. I build responsive web experiences and am seeking opportunities in full-stack development and AI.'
 };
@@ -26,5 +26,5 @@ export const experience = [];
 export const languages = [
   { name: 'Arabic', level: 'Native' },
   { name: 'English', level: 'B2 · IELTS' },
-  { name: 'French', level: 'A2' }
+  { name: 'French', level: 'B2' }
 ];
