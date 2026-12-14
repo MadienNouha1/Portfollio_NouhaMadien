@@ -47,11 +47,37 @@ export const translations = {
     skillNames: { Frontend: 'Frontend', Backend: 'Backend', Data: 'Données', 'Tools & infrastructure': 'Outils & infrastructure', 'Responsive design': 'Design adaptatif', 'Monitoring tools': 'Outils de supervision' }, projectYears: { Featured: 'À la une', Project: 'Projet', Collection: 'Collection' },
     projectCopy: {
       mycbs: { category: 'Santé · PWA', description: 'Application web et mobile de gestion clinique, avec des espaces par rôle, la gestion des processus et un chatbot d’orientation et de FAQ assisté par IA.', problem: 'Les équipes de clinique ont besoin d’un espace numérique clair pour accéder aux informations et gérer leurs activités quotidiennes.', objectives: 'Créer une expérience web et mobile accessible, avec des espaces adaptés aux rôles et une aide à l’orientation.', features: 'Espaces par rôle, gestion des processus et chatbot FAQ/orientation assisté par IA.', architecture: 'Interface React avec une API Node.js et Express, adossée à SQL Server.', challenges: 'Concilier clarté des processus, gestion des accès et simplicité du chatbot.', lessons: 'Une architecture de l’information adaptée aux rôles facilite l’utilisation d’outils complexes.' },
-      cogarde: { category: 'Application web', description: 'Projet développé avec Angular et Spring Boot. Les fonctionnalités et le contexte restent à préciser.', problem: 'Préciser le problème auquel le projet répond.', objectives: 'Préciser les objectifs du projet.', features: 'Ajouter les fonctionnalités confirmées.', architecture: 'Préciser l’architecture.', challenges: 'Préciser les défis de réalisation.', lessons: 'Ajouter les enseignements tirés.' },
+      cogarde: { category: 'Application web', description: 'Plateforme de garde d’enfants développée avec Angular et Spring Boot, avec des parcours distincts pour les parents et les nounous.', problem: 'Aider les familles et les nounous à trouver clairement leur point d’entrée sur la plateforme.', objectives: 'Présenter des parcours distincts pour les parents et les nounous.', features: 'Page d’accueil avec des accès séparés pour les parents et les nounous.', architecture: 'Interface Angular et backend Spring Boot.', challenges: 'Rendre les deux parcours faciles à distinguer.', lessons: 'Des accès organisés par rôle aident chaque personne à trouver le bon parcours.' },
       agroart: { category: 'Application web', description: 'Application web développée avec Laravel. Les fonctionnalités et le contexte restent à préciser.', problem: 'Préciser le problème auquel le projet répond.', objectives: 'Préciser les objectifs du projet.', features: 'Ajouter les fonctionnalités confirmées.', architecture: 'Préciser l’architecture.', challenges: 'Préciser les défis de réalisation.', lessons: 'Ajouter les enseignements tirés.' },
       randotn: { category: 'Tourisme · Application web', description: 'Application web PHP/MySQL autour de la randonnée ou du tourisme. Le périmètre exact reste à préciser.', problem: 'Préciser le problème auquel le projet répond.', objectives: 'Préciser les objectifs du projet.', features: 'Ajouter les fonctionnalités confirmées.', architecture: 'Préciser l’architecture.', challenges: 'Préciser les défis de réalisation.', lessons: 'Ajouter les enseignements tirés.' },
-      devops: { category: 'Infrastructure · Collection', description: 'Collection de projets pratiques autour de Docker, Jenkins, SonarQube, Terraform, AWS, Prometheus et Grafana.', problem: 'Préciser les enjeux opérationnels explorés.', objectives: 'Préciser les objectifs de chaque exercice.', features: 'Ajouter les pipelines, éléments d’infrastructure et fonctions de supervision confirmés.', architecture: 'Préciser l’architecture de chaque projet.', challenges: 'Préciser les défis de réalisation.', lessons: 'Ajouter les enseignements tirés.' }
+      devops: { category: 'Infrastructure · Collection', description: 'Collection de projets pratiques autour de Docker, Jenkins, SonarQube, Terraform, AWS, Prometheus et Grafana.', problem: 'Préciser les enjeux opérationnels explorés.', objectives: 'Préciser les objectifs de chaque exercice.', features: 'Ajouter les pipelines, éléments d’infrastructure et fonctions de supervision confirmés.', architecture: 'Préciser l’architecture de chaque projet.', challenges: 'Préciser les défis de réalisation.', lessons: 'Ajouter les enseignements tirés.' },
+      'rock-paper-scissors': { category: 'IA · Vision par ordinateur', description: 'Projet de classification d’images utilisant un CNN simple pour reconnaître les gestes « pierre », « feuille » ou « ciseaux » et afficher les scores de confiance.', problem: 'Reconnaître les gestes pierre, feuille et ciseaux à partir d’une image.', objectives: 'Classer un geste avec un CNN simple et afficher le score de confiance de chaque classe.', features: 'Analyse d’image, geste prédit et barres de probabilité pour pierre, feuille et ciseaux.', architecture: 'Un modèle CNN simple classe l’image dans l’une des trois catégories de gestes.', challenges: 'Distinguer les gestes et présenter clairement le niveau de confiance du modèle.', lessons: 'Afficher le score de chaque classe aide à interpréter la prédiction.' }
     }
   }
 };
+
+Object.assign(translations.en.nav, { certificates: 'Certificates' });
+Object.assign(translations.fr.nav, { certificates: 'Certificats' });
+Object.assign(translations.en, {
+  certificatesEyebrow: 'CERTIFICATES', certificatesTitle: 'Certificates & learning',
+  certificatesIntro: 'Professional training and certificates available to view or download.',
+  viewCertificate: 'View certificate', downloadCertificate: 'Download certificate',
+  certificateDescriptions: {
+    'spring-boot-backend': 'One month of training and coaching in back-end web development with Spring Boot.',
+    'spring-boot-angular': 'Two months of full-stack training and coaching with Spring Boot and Angular.',
+    'nvidia-deep-learning': 'Certificate in the fundamentals of deep learning from NVIDIA.',
+    'coursera-jira-scrum': 'Coursera Project Network certificate for completing a guided Jira SCRUM project.'
+  }
+});
+Object.assign(translations.fr, {
+  certificatesEyebrow: 'CERTIFICATS', certificatesTitle: 'Certificats et formations',
+  certificatesIntro: 'Formations professionnelles et certificats consultables ou téléchargeables.',
+  viewCertificate: 'Voir le certificat', downloadCertificate: 'Télécharger le certificat',
+  certificateDescriptions: {
+    'spring-boot-backend': 'Un mois de formation et de coaching en développement web back-end avec Spring Boot.',
+    'spring-boot-angular': 'Deux mois de formation et de coaching full-stack avec Spring Boot et Angular.',
+    'nvidia-deep-learning': 'Certificat NVIDIA sur les fondamentaux du deep learning.',
+    'coursera-jira-scrum': 'Certificat Coursera Project Network pour la réalisation d’un projet guidé avec Jira SCRUM.'
+  }
+});
 
